@@ -2,7 +2,26 @@ import hooks from '~/src/data/hooks.json'
 
 export type Platform = 'linkedin' | 'twitter' | 'instagram' | 'tiktok'
 export type Goal = 'engagement' | 'traffic' | 'follows' | 'dms'
-export type HookType = 'curiosity' | 'controversy' | 'story' | 'stat' | 'question' | 'listicle'
+export type HookType =
+  | 'curiosity'
+  | 'contrarian'
+  | 'mistake'
+  | 'howto'
+  | 'story'
+  | 'authority'
+  | 'fomo'
+  | 'question'
+  | 'listicle'
+  | 'timebased'
+  | 'beginner'
+  | 'advanced'
+  | 'mythbust'
+  | 'painpoint'
+  | 'opportunity'
+  | 'salespage'
+  | 'emailsubject'
+  | 'shortvideo'
+  | 'patterninterrupt'
 
 export type Hook = {
   id: string
@@ -31,11 +50,24 @@ export const GOAL_LABELS: Record<Goal, string> = {
 
 export const TYPE_LABELS: Record<HookType, string> = {
   curiosity: 'Curiosity',
-  controversy: 'Controversy',
+  contrarian: 'Contrarian',
+  mistake: 'Mistake / Warning',
+  howto: 'How-To / Value',
   story: 'Story',
-  stat: 'Stat',
+  authority: 'Authority / Proof',
+  fomo: 'FOMO',
   question: 'Question',
-  listicle: 'Listicle'
+  listicle: 'List Hooks',
+  timebased: 'Time-Based',
+  beginner: 'Beginner',
+  advanced: 'Advanced / Insider',
+  mythbust: 'Myth-Busting',
+  painpoint: 'Pain-Point',
+  opportunity: 'Opportunity / Growth',
+  salespage: 'Sales Page',
+  emailsubject: 'Email Subject',
+  shortvideo: 'Short Video Openers',
+  patterninterrupt: 'Pattern Interrupts'
 }
 
 export function filterHooks({

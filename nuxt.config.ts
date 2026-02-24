@@ -65,7 +65,12 @@ export default defineNuxtConfig({
       routes: (() => {
         const platforms = ['linkedin', 'twitter', 'instagram', 'tiktok']
         const goals = ['engagement', 'traffic', 'follows', 'dms']
-        const types = ['curiosity', 'controversy', 'story', 'stat', 'question', 'listicle']
+        const types = [
+          'curiosity', 'contrarian', 'mistake', 'howto', 'story', 'authority',
+          'fomo', 'question', 'listicle', 'timebased', 'beginner', 'advanced',
+          'mythbust', 'painpoint', 'opportunity', 'salespage', 'emailsubject',
+          'shortvideo', 'patterninterrupt'
+        ]
 
         const routes: string[] = ['/', '/categories']
 

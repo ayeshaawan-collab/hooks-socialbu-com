@@ -1,2719 +1,336 @@
 [
-  {
-    "id": "hook_0001",
-    "text": "POV: The client wants the logo bigger but also more subtle.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0002",
-    "text": "When they send the \"just a few small edits\" doc and it's 47 pages.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0003",
-    "text": "\"Can you make it pop?\" Sir, this is a social media post, not a firework.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0004",
-    "text": "The client approved the content calendar. The client changed their mind. The client approved again. It's Monday.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0005",
-    "text": "POV: You're explaining to the CEO why we can't just \"go viral.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0006",
-    "text": "When the client asks for a \"quick post\" and attaches a 12-paragraph brief.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0007",
-    "text": "\"We need this by EOD\" — it's 4:47 PM and they sent zero assets.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0008",
-    "text": "My client just asked me to make their Instagram look like Apple's. Their budget is $200/month.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0009",
-    "text": "The way my soul leaves my body when a client says \"Let's leverage synergy on socials.\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0010",
-    "text": "POV: The client screenshots a competitor's post and says \"do this but different.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0011",
-    "text": "When the approval chain is: intern → manager → director → VP → CEO → CEO's wife.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0012",
-    "text": "\"Hey! Just following up on those approvals from 3 weeks ago 🙂\" — me, slowly dying inside.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "follows",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0013",
-    "text": "The client wants to be on every platform but has content for none of them.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0014",
-    "text": "When they reject your caption and replace it with something that violates platform guidelines.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0015",
-    "text": "POV: You've explained the difference between reach and impressions four times this quarter.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0016",
-    "text": "\"Can we do something like what [brand with 10M followers] does?\" You have 230 followers, Karen.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "follows",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0017",
-    "text": "The client: \"We don't need a strategy, just post.\" Also the client: \"Why aren't we growing?\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0018",
-    "text": "When your client says they want to be \"edgy\" but flags the word \"damn\" in your copy.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0019",
-    "text": "Nothing prepares you for the email that starts with \"Per my last email...\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0020",
-    "text": "POV: The client sends you a blurry iPhone 4 photo and asks you to \"make it aesthetic.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0021",
-    "text": "My client just asked if I can \"hack the algorithm.\" I'm a social media manager, not Anonymous.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0022",
-    "text": "When the client's \"urgent revision\" is changing a period to an exclamation mark.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0023",
-    "text": "The client approved the campaign. The client's nephew had \"some thoughts.\" We're starting over.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0024",
-    "text": "\"Why can't we just use Canva?\" — the sentence that ends careers.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0025",
-    "text": "POV: You're on PTO and the client texts your personal number at 11 PM.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0026",
-    "text": "When the client wants a 60-second Reel but gives you one stock photo and a prayer.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0027",
-    "text": "\"Let's circle back\" is corporate for \"I'm going to waste another week of your life.\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0028",
-    "text": "The client: \"Our target audience is everyone.\" Me: 🚪🚶",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0029",
-    "text": "When they want \"authentic content\" but won't let you post anything without a legal review.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0030",
-    "text": "POV: The monthly report meeting where you explain that likes don't equal sales. Again.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0031",
-    "text": "My client asked me to respond to a negative review by \"clapping back.\" On their dental practice page.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0032",
-    "text": "When the revision request is just the original brief reworded.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0033",
-    "text": "\"We want UGC vibes but make it corporate-approved.\" Pick a lane.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0034",
-    "text": "The client's brand guidelines are 80 pages. Their budget is \"exposure.\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0035",
-    "text": "POV: The client joins the Zoom call 20 minutes late and says \"Give me the quick version.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0036",
-    "text": "Nothing hurts more than a client saying \"My daughter could do this, she's on TikTok.\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0037",
-    "text": "When the client's idea of \"engagement\" is commenting \"🔥\" on their own posts.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0038",
-    "text": "The brief said \"fun and playful.\" The feedback said \"too fun, more professional.\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0039",
-    "text": "POV: Client asks why their post didn't go viral. It was a stock photo of a handshake.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0040",
-    "text": "When they forward you a 2019 marketing article and say \"Let's try this strategy.\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0041",
-    "text": "\"Just make it go viral\" — the five words that haunt every SMM's dreams.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0042",
-    "text": "The client wants a TikTok presence but refuses to show their face, product, or office.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0043",
-    "text": "When you realize the \"quick call\" has been going for 90 minutes.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0044",
-    "text": "POV: You send 3 creative options. They want a 4th that's \"a mix of all three but different.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0045",
-    "text": "My client just asked me to post the same graphic every day for a month. For \"consistency.\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0046",
-    "text": "When the client says \"Let's go viral for the right reasons\" after the last post went viral for the wrong ones.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0047",
-    "text": "The audacity of a client asking \"What do we even pay you for?\" after ignoring every recommendation.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0048",
-    "text": "POV: The client's \"inspo board\" is just screenshots of posts from 2017.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0049",
-    "text": "When you write 10 caption options and they reply \"These are good but can we try something else?\"",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0050",
-    "text": "This job would be perfect if it weren't for the clients.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0051",
-    "text": "My boss thinks I worked all weekend. I scheduled everything Friday at noon.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0052",
-    "text": "How I manage 12 client accounts and still clock out at 5.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0053",
-    "text": "POV: Your coworker is manually posting while you automated everything last Tuesday.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0054",
-    "text": "I used to spend 4 hours scheduling content. Now it takes me 20 minutes. Not exaggerating.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0055",
-    "text": "The secret to looking like you never sleep? Automation. You actually sleep great.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0056",
-    "text": "When people ask how I handle 10 brands solo — I just smile and change the subject.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0057",
-    "text": "I'm not a better social media manager than you. I just have better tools.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0058",
-    "text": "POV: It's 2 AM and your posts are going live across 6 platforms. You're asleep.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0059",
-    "text": "My clients think I have a team of five. It's me and my automation workflows.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0060",
-    "text": "Stop working harder. Start automating smarter. This isn't a motivational poster — it's a business model.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0061",
-    "text": "I automate my entire content queue on Sunday. The rest of the week? Strategy and naps.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0062",
-    "text": "POV: You set up one automation and it saves you 10 hours a week. Every week. Forever.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0063",
-    "text": "The way my freelancer friends look at me when I tell them I don't manually post anymore.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0064",
-    "text": "If you're still copy-pasting captions across platforms, we need to talk.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0065",
-    "text": "I replaced three browser tabs, two apps, and an alarm with one tool.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0066",
-    "text": "The \"How do you do it all?\" question hits different when the answer is automation.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0067",
-    "text": "My content goes out at the perfect time in every timezone. No, I don't wake up at 3 AM.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0068",
-    "text": "POV: You realize you've been the bottleneck in your own workflow this whole time.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0069",
-    "text": "Automation isn't cheating. It's what separates a $3k/mo freelancer from a $10k/mo one.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0070",
-    "text": "When your client says \"You're always on top of things\" and you're literally at brunch.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0071",
-    "text": "I used to dread Mondays. Then I automated my Monday posts on Thursday.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0072",
-    "text": "The flex isn't working 80 hours. The flex is getting 80-hour results in 20.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0073",
-    "text": "POV: Setting up automations while your competition is still debating which tool to use.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0074",
-    "text": "My Instagram Stories post themselves. My RSS feed auto-shares to Twitter. I'm at the gym.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0075",
-    "text": "Stop wearing \"busy\" as a badge. Automate the busywork.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0076",
-    "text": "When someone says \"Must be nice to have free time\" — yeah, I engineered it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0077",
-    "text": "I built a content machine that runs while I sleep. Took me one afternoon.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0078",
-    "text": "POV: Your automated workflow catches a gap in your content calendar before you do.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0079",
-    "text": "The best part of automation? Your content never misses a beat, even when you do.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0080",
-    "text": "People think I'm online 24/7. My scheduling tool is. I'm not.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0081",
-    "text": "How I went from \"always behind\" to \"always ahead\" with one setup session.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0082",
-    "text": "When you automate your recycling content and your old posts keep driving traffic.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0083",
-    "text": "I don't hustle. I automate. There's a difference.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0084",
-    "text": "POV: You scheduled an entire month of content before your morning coffee got cold.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0085",
-    "text": "My workflow: Create → Schedule → Automate → Forget → Get paid.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0086",
-    "text": "The first rule of managing multiple clients: Never do manually what a robot can do for you.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0087",
-    "text": "When people find out I run my whole agency from my phone and a scheduling tool.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0088",
-    "text": "I spend more time on strategy than posting. That's how it should be.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0089",
-    "text": "POV: It's Friday afternoon and next week's content is already queued across all clients.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0090",
-    "text": "Automation didn't replace my creativity. It gave me time to actually be creative.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0091",
-    "text": "The moment I stopped scheduling posts one-by-one, my revenue doubled. Not because I worked more.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0092",
-    "text": "My \"secret team member\" costs less than a coffee subscription.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0093",
-    "text": "When your automation handles a client's weekend post and they think you're \"so dedicated.\"",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0094",
-    "text": "I have a rule: If I do it more than twice, I automate it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0095",
-    "text": "POV: Watching your competitor scramble to post while your entire week went live at 6 AM.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0096",
-    "text": "I just onboarded a new client and had their first month scheduled in under an hour.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0097",
-    "text": "Not to flex, but I took a week off and nobody noticed because everything was automated.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0098",
-    "text": "The look on my client's face when I show them the content queue a month in advance.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0099",
-    "text": "Working smarter isn't a cliché when you literally halve your hours and double your output.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0100",
-    "text": "If your tools make you work more, they're not tools. They're chains.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0101",
-    "text": "Imagine still setting alarms to post Instagram Stories in 2025.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0102",
-    "text": "Why I cancelled my $99/month scheduling tool and never looked back.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0103",
-    "text": "Your scheduling tool can't do this. Watch.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0104",
-    "text": "I switched from Hootsuite and saved $70/month. Here's what I got that they don't offer.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0105",
-    "text": "Name one other scheduler that lets you automate posts based on RSS feeds. I'll wait.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0106",
-    "text": "POV: You find out your $200/month tool still can't schedule Stories automatically.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0107",
-    "text": "The tool nobody talks about that does everything Buffer does — plus automation.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0108",
-    "text": "Story scheduling. Automation workflows. AI captions. One tool. Under $20.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0109",
-    "text": "I'm not saying your scheduler is outdated. Actually, yes I am.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0110",
-    "text": "When people ask \"Hootsuite or Buffer?\" and I say \"Neither.\"",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0111",
-    "text": "Every feature I wished my old scheduler had? Already built into the one I use now.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0112",
-    "text": "POV: Discovering a tool that auto-generates content from your blog RSS feed.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0113",
-    "text": "Stop paying enterprise prices for basic scheduling. I found something better.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0114",
-    "text": "If your tool can't automate conditional workflows, it's a calendar. Not a tool.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0115",
-    "text": "The AI content generator in this tool actually writes good captions. I was shocked too.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0116",
-    "text": "Sprout Social charges $249/month. Let me show you what I get for a fraction of that.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0117",
-    "text": "\"But does it schedule to TikTok?\" Yes. And Stories. And it auto-posts. Next question.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0118",
-    "text": "I tested 7 social media schedulers. Only one let me build actual automation logic.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0119",
-    "text": "Your scheduler makes you do the work. Mine does the work for me.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0120",
-    "text": "POV: Your old tool sunset a feature you need. Your new tool keeps shipping new ones.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0121",
-    "text": "The automation builder in SocialBu is what I thought Zapier + Buffer would be — but in one place.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0122",
-    "text": "Imagine paying $99/month and still not being able to auto-recycle your best content.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0123",
-    "text": "My favorite feature nobody knows about: automated posting rules based on content type.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0124",
-    "text": "When I found out I could schedule Google Business Profile posts from the same dashboard.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0125",
-    "text": "\"We're moving to Later.\" Cool. Let me know when you need automation and come back.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0126",
-    "text": "One tool replaced my scheduler, my AI writer, and my content recycler. Saved me 3 subscriptions.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0127",
-    "text": "The RSS-to-social auto-posting alone is worth switching for.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0128",
-    "text": "POV: You show your agency partner the automation workflows and they cancel Sprout on the spot.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0129",
-    "text": "Your tool schedules posts. My tool schedules, auto-generates, recycles, and responds. We are not the same.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0130",
-    "text": "Still waiting for Hootsuite to add Story scheduling? I've been doing it for months.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0131",
-    "text": "\"It's not about the tool.\" Actually, when the tool saves me 15 hours a week, it is.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0132",
-    "text": "The day I found conditional automation in a $19/month tool, I ugly cried.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0133",
-    "text": "If you manage multiple brands and aren't using workspace automation, you're leaving money on the table.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0134",
-    "text": "Why am I paying less and getting more than people on \"premium\" schedulers?",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0135",
-    "text": "POV: Your competitor's tool goes down during a product launch. Yours doesn't.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0136",
-    "text": "I need you to understand — AI caption generation inside your scheduler changes everything.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0137",
-    "text": "\"But I've always used Buffer.\" And I used to use a flip phone. Things evolve.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0138",
-    "text": "When the free trial has more features than your paid plan on another tool.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0139",
-    "text": "You're paying for a social media tool that can't auto-post? That's just a fancy calendar.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0140",
-    "text": "POV: Setting up an automation that reposts your top content every 30 days — automatically.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0141",
-    "text": "The scheduling tool hierarchy: Calendar → Scheduler → Automation platform. Most of y'all are stuck at level 1.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0142",
-    "text": "Cancelled: Hootsuite. Cancelled: Sprout. Kept: The one that actually automates.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0143",
-    "text": "When you realize you've been overpaying by 400% for fewer features.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0144",
-    "text": "If your scheduler doesn't have a visual automation builder, it's 2019 technology.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0145",
-    "text": "I switched tools mid-client and they said \"Your content has been way more consistent.\" The tool matters.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0146",
-    "text": "AI-generated alt text. Auto-hashtag suggestions. Bulk scheduling. One dashboard.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0147",
-    "text": "The fact that I can build if/then automations for my content workflow without code? Game over.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0148",
-    "text": "You're spending $300/month on social tools. I spend $19. Our output is the same.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0149",
-    "text": "POV: Your client asks \"How are you posting Stories while you're offline?\" and you just wink.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0150",
-    "text": "I dare you to compare your current tool's feature list to this one. Go ahead. I'll wait.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0151",
-    "text": "Social media managers shouldn't write copy anymore. AI should draft it. You should edit it. Fight me.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0152",
-    "text": "Your scheduling tool is a scam if it charges per platform.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0153",
-    "text": "Posting every day is a waste of time and I can prove it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0154",
-    "text": "Most social media \"strategies\" are just posting and praying with extra steps.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0155",
-    "text": "If you're still using Hootsuite in 2025, you don't actually care about efficiency.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0156",
-    "text": "Hot take: Social media managers are the most underpaid people in marketing. And it's not close.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "controversy",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0157",
-    "text": "Nobody needs a $300/month scheduling tool. Nobody.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0158",
-    "text": "\"Post when your audience is online\" is the most useless advice in social media.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0159",
-    "text": "Engagement pods are cheating and your metrics are fake. I said what I said.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0160",
-    "text": "Your agency charges $5K/month for social but uses free tools. That's called a margin, not a strategy.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0161",
-    "text": "The \"best time to post\" doesn't exist. Your content just isn't good enough.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0162",
-    "text": "Social media managers who won't learn automation will be unemployed in 2 years.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0163",
-    "text": "Hashtags on Instagram are dead. You just haven't accepted it yet.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0164",
-    "text": "If your content strategy is \"repurpose everything,\" you don't have a content strategy.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0165",
-    "text": "The social media industry has a burnout problem and nobody in leadership cares.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0166",
-    "text": "Hot take: Most social media courses are just recycled free content in a $997 wrapper.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "controversy",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0167",
-    "text": "Scheduling tools that don't auto-post are just to-do lists with a subscription.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0168",
-    "text": "Your boss doesn't understand what you do and never will. Stop trying to explain it.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0169",
-    "text": "\"We need to be on Threads\" — no, you need to be good on the platforms you're already on.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0170",
-    "text": "The SMM-to-burnout pipeline is real and we need to talk about it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0171",
-    "text": "If you can't explain your social strategy in one sentence, it's not a strategy.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0172",
-    "text": "Most brands don't need a social media manager. They need a content system.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0173",
-    "text": "Charging hourly as a freelance SMM is financial self-harm.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0174",
-    "text": "The creator economy doesn't care about your marketing degree.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0175",
-    "text": "\"We want organic growth\" is code for \"We have no budget and expect miracles.\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0176",
-    "text": "Social media managers should charge more than they think. Double it. Seriously.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0177",
-    "text": "If your tool requires a \"setup specialist,\" it's too complicated.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0178",
-    "text": "Most agency owners couldn't manage a single Instagram account themselves. Let that sink in.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0179",
-    "text": "The best social media manager I know doesn't have a large following. Clout ≠ competence.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "follows",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0180",
-    "text": "Posting Reels just because Instagram wants you to is not a strategy. It's obedience.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0181",
-    "text": "You don't have an engagement problem. You have a content problem.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0182",
-    "text": "90% of social media \"audits\" are just someone googling best practices and reformatting them.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0183",
-    "text": "\"We need to go viral\" should be an immediate red flag from any client.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0184",
-    "text": "The biggest lie in social media marketing: \"Content is king.\" Distribution is king. Content is the court jester.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0185",
-    "text": "If you're a social media manager making under $50K, you're being exploited. Full stop.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0186",
-    "text": "Threads is a ghost town and pretending otherwise won't save your content calendar.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0187",
-    "text": "Hot take: AI-generated content is already better than what most brands post manually.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "controversy",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0188",
-    "text": "Your competitor isn't outworking you. They're out-automating you.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0189",
-    "text": "The \"authenticity\" trend in marketing is just another performance. Change my mind.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0190",
-    "text": "If your social media tool hasn't shipped a new feature in 6 months, switch.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0191",
-    "text": "Social media managers should own equity in the brands they grow. There. I said it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0192",
-    "text": "\"Best practices\" is just another way of saying \"what everyone else is doing.\" That's not a strategy.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0193",
-    "text": "The ROI of social media can absolutely be measured. You're just not doing it right.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0194",
-    "text": "Most social media agencies are one automation tool away from needing half the staff.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0195",
-    "text": "If your social media manager is also your graphic designer, copywriter, and photographer — pay them accordingly.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0196",
-    "text": "Twitter/X is a dumpster fire and brands still being there are just watching it burn.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0197",
-    "text": "The obsession with follower count in 2025 tells me everything about your marketing maturity.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "follows",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0198",
-    "text": "You don't need 10 tools. You need one good one and the discipline to use it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0199",
-    "text": "Hot take: The best-performing content takes 15 minutes to make. The stuff you spent 3 hours on? Flopped.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0200",
-    "text": "Stop romanticizing hustle culture in social media. Automate and go home.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0201",
-    "text": "6 AM morning routine of a 6-figure freelance social media manager.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0202",
-    "text": "What managing 15 client accounts actually looks like (it's calmer than you think).",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0203",
-    "text": "A day in my life as a fully remote SMM who automates everything.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0204",
-    "text": "Monday morning: coffee, content queue review, done by 10 AM.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0205",
-    "text": "POV: Your entire work day is strategy and creativity because the busywork runs itself.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0206",
-    "text": "Working from a café in Lisbon while my content posts across 8 accounts.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0207",
-    "text": "What 4-hour work days look like when you've automated the right things.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0208",
-    "text": "The \"boring\" morning routine that makes me $8K/month in social media management.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0209",
-    "text": "9-to-5 SMMs vs. freelance SMMs who automate — we are not the same.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0210",
-    "text": "A realistic day in my life running a solo social media agency.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0211",
-    "text": "What my Sunday content batch session looks like (2 hours for the whole week).",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0212",
-    "text": "POV: You wake up to engagement notifications from posts you scheduled days ago.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0213",
-    "text": "The afternoon walk I take every day because I finished my work by noon.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0214",
-    "text": "Lunch break at my desk? Never. Here's why my workflow allows real breaks.",
-    "platform": [
-      "linkedin",
-      "twitter"
-    ],
-    "goal": "engagement",
-    "hookType": "question",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0215",
-    "text": "Corporate baddie energy: managing enterprise clients from my apartment in sweats.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0216",
-    "text": "A week in my life as a freelance SMM — the flexibility is unmatched.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0217",
-    "text": "What \"work-life balance\" actually looks like when you stop doing tasks a tool can do.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "controversy",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0218",
-    "text": "The 3-screen setup that runs my entire social media agency.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0219",
-    "text": "POV: It's Wednesday and you've already done everything for the week.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0220",
-    "text": "How I manage my mornings: inbox zero, content check, automation review, gym by 9.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "dms",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0221",
-    "text": "Day in the life of an SMM who actually has boundaries. Radical, I know.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0222",
-    "text": "When people ask what I do all day and the answer is \"think\" — because the execution is automated.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0223",
-    "text": "Friday content dump: scheduling next week in one focused session.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0224",
-    "text": "My \"commute\" is from bed to my desk, 7 steps. Agency owner life.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "listicle",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0225",
-    "text": "What it looks like when your systems are so good you forget you have clients.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0226",
-    "text": "The Saturday morning that built my entire next month's content calendar.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0227",
-    "text": "Pack my bag for a work-from-anywhere day: laptop, charger, automation tool. That's it.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0228",
-    "text": "A chaotic but organized day running social for a product launch.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0229",
-    "text": "My nighttime routine as an SMM: close laptop at 5, don't open it again. Revolutionary.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0230",
-    "text": "What \"scaling\" actually looks like: same hours, more clients, better systems.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0231",
-    "text": "POV: You're at a friend's birthday party and your content is still posting on schedule.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0232",
-    "text": "The coffee shop is my office. The automation tool is my assistant.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0233",
-    "text": "Day in the life: Client calls in the morning, creative work at noon, offline by 3.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0234",
-    "text": "How I turned \"overworked agency employee\" into \"calm freelancer with systems.\"",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0235",
-    "text": "My workspace tour — minimalist setup for maximum output.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0236",
-    "text": "When your automation handles a client emergency while you're at yoga.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0237",
-    "text": "5 PM on a Friday as a social media manager who actually logs off.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0238",
-    "text": "A \"slow\" work day for me: 3 client check-ins, one strategy session, two hours of deep work.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0239",
-    "text": "What it's like running a social agency from different countries every month.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0240",
-    "text": "My daily non-negotiables: morning pages, content audit, automation check, workout.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0241",
-    "text": "POV: Your \"busy season\" looks the same as your \"slow season\" because systems don't have seasons.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0242",
-    "text": "The real luxury of being a freelance SMM isn't money — it's Tuesday afternoons off.",
-    "platform": [
-      "tiktok",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0243",
-    "text": "Behind the scenes of managing a 6-figure agency with no employees.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0244",
-    "text": "Wake up, check dashboards, approve automated posts, go live my life.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0245",
-    "text": "A productive work day that ends at 2 PM. This is what good systems buy you.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0246",
-    "text": "The glow-up from \"I work all the time\" to \"My tools work all the time.\"",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0247",
-    "text": "Cozy fall morning managing social media from my home office.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0248",
-    "text": "What I do in the 3 hours I saved today by not manually posting.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "story",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0249",
-    "text": "Day 1 vs. Day 365 of automating my social media workflow.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0250",
-    "text": "This is what \"working smarter\" actually looks like. No cap.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0251",
-    "text": "The posting schedule that grew my client's account by 40% in 60 days.",
-    "platform": [
-      "linkedin",
-      "instagram"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0252",
-    "text": "3 automations every social media manager needs set up right now.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0253",
-    "text": "How to schedule Instagram Stories without setting an alarm. Takes 2 minutes.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0254",
-    "text": "The content batching method that saves me 10 hours a week.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0255",
-    "text": "How to auto-post your blog content to every social platform.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0256",
-    "text": "Stop scheduling posts one at a time. Here's the bulk method.",
-    "platform": [
-      "twitter",
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0257",
-    "text": "The 5-3-2 content ratio that works for literally every brand.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0258",
-    "text": "How to set up content recycling so your best posts keep working.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0259",
-    "text": "One automation that replies to comments while you sleep.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  },
-  {
-    "id": "hook_0260",
-    "text": "How to create a week of content in 90 minutes flat.",
-    "platform": [
-      "linkedin"
-    ],
-    "goal": "engagement",
-    "hookType": "curiosity",
-    "source": "SocialBu internal library"
-  }
+  {"id": "hook_0001", "text": "Nobody is talking about this in [your niche]", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0002", "text": "This changed everything for my [result]", "platform": ["instagram", "twitter"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0003", "text": "I tried this for 7 days… here's what happened", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0004", "text": "The hidden reason your [result] is stuck", "platform": ["linkedin"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0005", "text": "This simple tweak doubled my results", "platform": ["instagram"], "goal": "traffic", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0006", "text": "Most people miss this one thing", "platform": ["twitter"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0007", "text": "I wish I knew this earlier", "platform": ["instagram"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0008", "text": "This looks small but changes everything", "platform": ["instagram"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0009", "text": "The truth behind fast growth", "platform": ["linkedin"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0010", "text": "This works even if nothing else did", "platform": ["linkedin"], "goal": "follows", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0011", "text": "What no one tells beginners", "platform": ["instagram"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0012", "text": "This strategy feels unfair", "platform": ["linkedin"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0013", "text": "Why this works when others fail", "platform": ["twitter"], "goal": "traffic", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0014", "text": "I tested the popular advice", "platform": ["twitter"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0015", "text": "The shortcut nobody shares", "platform": ["instagram"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0016", "text": "This breaks the usual rules", "platform": ["linkedin"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0017", "text": "The quiet trick top performers use", "platform": ["linkedin"], "goal": "traffic", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0018", "text": "This looks wrong but works", "platform": ["tiktok"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0019", "text": "What happened shocked me", "platform": ["instagram"], "goal": "engagement", "hookType": "curiosity", "source": "SocialBu internal library"},
+  {"id": "hook_0020", "text": "One small change, big impact", "platform": ["linkedin"], "goal": "follows", "hookType": "curiosity", "source": "SocialBu internal library"},
+
+  {"id": "hook_0021", "text": "Stop doing more. Do this instead", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0022", "text": "Hard work isn't the problem", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0023", "text": "Growth doesn't come from posting daily", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0024", "text": "You don't need a big audience", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0025", "text": "More tools won't fix this", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0026", "text": "Consistency alone won't grow you", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0027", "text": "Most advice is slowing you down", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0028", "text": "Stop chasing trends", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0029", "text": "You're optimizing the wrong thing", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0030", "text": "Busy doesn't mean productive", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0031", "text": "More content isn't the answer", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0032", "text": "You don't need motivation", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0033", "text": "Perfection is killing your growth", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0034", "text": "Stop learning. Start doing this", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0035", "text": "Scaling isn't about working harder", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0036", "text": "Small audiences can win big", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0037", "text": "Posting daily can hurt you", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0038", "text": "The popular strategy is outdated", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0039", "text": "Doing more is hurting results", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+  {"id": "hook_0040", "text": "Simple beats complex every time", "platform": ["instagram", "linkedin"], "goal": "engagement", "hookType": "contrarian", "source": "SocialBu internal library"},
+
+  {"id": "hook_0041", "text": "You're losing results because of this", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0042", "text": "This mistake costs people months", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0043", "text": "Stop doing this immediately", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0044", "text": "Most beginners ruin their progress here", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0045", "text": "This silent mistake kills growth", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0046", "text": "Avoid this common trap", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0047", "text": "This looks right but isn't", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0048", "text": "You're wasting time on this", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0049", "text": "This habit blocks your results", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0050", "text": "Most people quit right here", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0051", "text": "This one mistake slows everything", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0052", "text": "Stop copying what others do", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0053", "text": "This shortcut backfires", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0054", "text": "Wrong focus, wrong results", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0055", "text": "You're solving the wrong problem", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0056", "text": "This mistake looks productive", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0057", "text": "Most people ignore this warning", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0058", "text": "This is where growth breaks", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0059", "text": "You're fixing the wrong thing", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+  {"id": "hook_0060", "text": "This decision costs you daily", "platform": ["twitter", "linkedin"], "goal": "engagement", "hookType": "mistake", "source": "SocialBu internal library"},
+
+  {"id": "hook_0061", "text": "How to get [result] without burning out", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0062", "text": "How to grow faster with less effort", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0063", "text": "How to fix slow results today", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0064", "text": "How to stand out in [your niche]", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0065", "text": "How to attract the right audience", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0066", "text": "How to turn attention into sales", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0067", "text": "How to stay consistent easily", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0068", "text": "How to simplify your workflow", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0069", "text": "How to grow without paid ads", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0070", "text": "How to create content that converts", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0071", "text": "How to get results in [timeframe]", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0072", "text": "How to start from zero", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0073", "text": "How to scale what's already working", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0074", "text": "How to fix low engagement fast", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0075", "text": "How to save hours every week", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0076", "text": "How to grow without a big team", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0077", "text": "How to make your message clear", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0078", "text": "How to turn skills into income", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0079", "text": "How to build systems that scale", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+  {"id": "hook_0080", "text": "How to grow with simple habits", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "howto", "source": "SocialBu internal library"},
+
+  {"id": "hook_0081", "text": "I started with nothing", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0082", "text": "This failure changed everything", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0083", "text": "My worst decision taught me this", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0084", "text": "From zero to [result]", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0085", "text": "I almost quit before this happened", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0086", "text": "What happened next surprised me", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0087", "text": "This didn't work… until this", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0088", "text": "The turning point was simple", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0089", "text": "I tried everything before this", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0090", "text": "One decision changed my path", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0091", "text": "I learned this the hard way", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0092", "text": "This moment changed my mindset", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0093", "text": "Behind the scenes of my growth", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0094", "text": "What I would do differently now", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0095", "text": "The lesson nobody told me", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+  {"id": "hook_0096", "text": "This small win mattered most", "platform": ["linkedin"], "goal": "engagement", "hookType": "story", "source": "SocialBu internal library"},
+
+  {"id": "hook_0097", "text": "This worked for 100+ people", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0098", "text": "Real results from real users", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0099", "text": "Data shows this works best", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0100", "text": "Tested across multiple industries", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0101", "text": "Proven strategy for consistent growth", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0102", "text": "Backed by real numbers", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0103", "text": "Used by top performers", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0104", "text": "Results in under [timeframe]", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0105", "text": "Clients achieved [result]", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0106", "text": "This system scales reliably", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0107", "text": "Measured and optimized", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0108", "text": "Case study inside", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0109", "text": "Before and after results", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0110", "text": "What the numbers reveal", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+  {"id": "hook_0111", "text": "Benchmark results explained", "platform": ["linkedin"], "goal": "follows", "hookType": "authority", "source": "SocialBu internal library"},
+
+  {"id": "hook_0112", "text": "This won't stay available long", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0113", "text": "You're late if you ignore this", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0114", "text": "Everyone is moving to this", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0115", "text": "Early users are winning fast", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0116", "text": "Limited spots open", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0117", "text": "Don't miss this shift", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0118", "text": "This window is closing", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0119", "text": "The opportunity is now", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0120", "text": "Before the market gets crowded", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0121", "text": "Act before prices change", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0122", "text": "This trend is accelerating", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0123", "text": "Get ahead while you can", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0124", "text": "Don't fall behind", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0125", "text": "The early advantage matters", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+  {"id": "hook_0126", "text": "Now is the easiest time", "platform": ["linkedin"], "goal": "follows", "hookType": "fomo", "source": "SocialBu internal library"},
+
+  {"id": "hook_0127", "text": "Why is your growth slowing?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0128", "text": "What's blocking your results?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0129", "text": "Are you solving the wrong problem?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0130", "text": "What if this is the missing piece?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0131", "text": "Are you overcomplicating this?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0132", "text": "What would doubling results change?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0133", "text": "Why do others grow faster?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0134", "text": "Are you ready to scale?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0135", "text": "What's your next move?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0136", "text": "Is your strategy working?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0137", "text": "What are you optimizing for?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0138", "text": "Are you stuck or scaling?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0139", "text": "What happens if you change this?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0140", "text": "Are you measuring the right thing?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+  {"id": "hook_0141", "text": "What's costing you time daily?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "question", "source": "SocialBu internal library"},
+
+  {"id": "hook_0142", "text": "3 ways to get faster results", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0143", "text": "5 mistakes beginners make", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0144", "text": "7 tools that save hours", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0145", "text": "4 habits that drive growth", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0146", "text": "6 steps to consistent progress", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0147", "text": "10 ideas you can use today", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0148", "text": "3 changes that increase conversions", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0149", "text": "5 patterns top performers follow", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0150", "text": "8 shortcuts that actually work", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0151", "text": "4 signs your strategy is broken", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0152", "text": "6 ways to simplify your workflow", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0153", "text": "5 ideas for quick wins", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0154", "text": "3 things to stop doing now", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0155", "text": "7 lessons from real results", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+  {"id": "hook_0156", "text": "9 tactics that scale", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "listicle", "source": "SocialBu internal library"},
+
+  {"id": "hook_0157", "text": "Results in 30 days", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0158", "text": "Fix this in 10 minutes", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0159", "text": "Start seeing changes this week", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0160", "text": "Build this in one hour", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0161", "text": "Improve results today", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0162", "text": "One week challenge", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0163", "text": "Results faster than expected", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0164", "text": "Quick win in 5 minutes", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0165", "text": "From zero in 14 days", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0166", "text": "Daily habit that works", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0167", "text": "Weekend setup guide", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0168", "text": "30-minute growth plan", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0169", "text": "Short routine, big results", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0170", "text": "Fast fix for slow progress", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+  {"id": "hook_0171", "text": "Immediate impact strategy", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "timebased", "source": "SocialBu internal library"},
+
+  {"id": "hook_0172", "text": "Start even if you're new", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0173", "text": "No experience needed", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0174", "text": "Simple steps anyone can follow", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0175", "text": "Beginner-friendly system", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0176", "text": "Start from zero today", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0177", "text": "No tools required", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0178", "text": "Easy first step", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0179", "text": "Learn this in minutes", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0180", "text": "Start small, grow fast", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0181", "text": "Perfect for beginners", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0182", "text": "No budget needed", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0183", "text": "Step-by-step guide", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0184", "text": "Start without a team", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0185", "text": "No tech skills needed", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+  {"id": "hook_0186", "text": "Your first win starts here", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "beginner", "source": "SocialBu internal library"},
+
+  {"id": "hook_0187", "text": "Advanced strategy most skip", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0188", "text": "What experts do differently", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0189", "text": "Hidden lever for scaling", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0190", "text": "Optimization beyond basics", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0191", "text": "Pro-level workflow", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0192", "text": "The 1% improvement rule", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0193", "text": "Scaling without friction", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0194", "text": "Deep optimization method", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0195", "text": "Advanced metrics that matter", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0196", "text": "Insider growth framework", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0197", "text": "High-level execution plan", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0198", "text": "What top performers automate", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0199", "text": "Beyond beginner strategies", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0200", "text": "The leverage mindset", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+  {"id": "hook_0201", "text": "Advanced positioning tactic", "platform": ["linkedin", "twitter"], "goal": "traffic", "hookType": "advanced", "source": "SocialBu internal library"},
+
+  {"id": "hook_0202", "text": "Growth isn't about posting daily", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0203", "text": "More followers don't mean more sales", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0204", "text": "You don't need expensive tools", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0205", "text": "Viral isn't always profitable", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0206", "text": "Consistency alone won't scale", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0207", "text": "Automation isn't the enemy", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0208", "text": "Small audiences convert better", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0209", "text": "More content isn't better", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0210", "text": "Engagement doesn't equal revenue", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0211", "text": "You don't need perfect branding", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0212", "text": "Longer content isn't always better", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0213", "text": "Paid ads aren't required", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0214", "text": "Trends don't build businesses", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0215", "text": "Complex funnels aren't necessary", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+  {"id": "hook_0216", "text": "More features won't fix this", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "mythbust", "source": "SocialBu internal library"},
+
+  {"id": "hook_0217", "text": "Low engagement is fixable", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0218", "text": "Slow growth hurts momentum", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0219", "text": "Burnout isn't the solution", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0220", "text": "Stop wasting hours daily", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0221", "text": "Too much effort, little return", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0222", "text": "Feeling stuck? Start here", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0223", "text": "No leads coming in?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0224", "text": "Overwhelmed by tools?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0225", "text": "Working hard, no results?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0226", "text": "Content not converting?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0227", "text": "Audience not responding?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0228", "text": "Strategy feels confusing?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0229", "text": "Time running out daily?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0230", "text": "Growth feels slow?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+  {"id": "hook_0231", "text": "Nothing seems to work?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "painpoint", "source": "SocialBu internal library"},
+
+  {"id": "hook_0232", "text": "Small changes, big growth", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0233", "text": "Turn attention into income", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0234", "text": "Build once, scale forever", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0235", "text": "Leverage what you already have", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0236", "text": "Create assets that compound", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0237", "text": "Turn skills into revenue", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0238", "text": "Scale without more hours", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0239", "text": "Grow with simple systems", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0240", "text": "Use momentum to your advantage", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0241", "text": "Multiply results, not effort", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0242", "text": "Build long-term growth", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0243", "text": "Position for bigger opportunities", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0244", "text": "Create predictable results", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0245", "text": "Design your growth engine", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+  {"id": "hook_0246", "text": "Unlock hidden potential", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "traffic", "hookType": "opportunity", "source": "SocialBu internal library"},
+
+  {"id": "hook_0247", "text": "Get [result] without extra work", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0248", "text": "A simple system for consistent growth", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0249", "text": "Built for real results, not theory", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0250", "text": "Start seeing results in [timeframe]", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0251", "text": "No complex setup required", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0252", "text": "Designed for busy professionals", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0253", "text": "Proven across industries", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0254", "text": "Scale without burnout", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0255", "text": "Turn effort into predictable results", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0256", "text": "Works even if you tried everything", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0257", "text": "Step-by-step implementation included", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0258", "text": "Built for long-term growth", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0259", "text": "Clear strategy, simple execution", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0260", "text": "Remove guesswork completely", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0261", "text": "Results you can measure", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0262", "text": "Start from your current level", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0263", "text": "No prior experience needed", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0264", "text": "Built to scale with you", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0265", "text": "Simple, practical, effective", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+  {"id": "hook_0266", "text": "Start your transformation today", "platform": ["linkedin"], "goal": "follows", "hookType": "salespage", "source": "SocialBu internal library"},
+
+  {"id": "hook_0267", "text": "This might surprise you", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0268", "text": "Quick idea for better results", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0269", "text": "You're closer than you think", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0270", "text": "Most people miss this", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0271", "text": "Small change, big impact", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0272", "text": "Your next growth step", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0273", "text": "This worked better than expected", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0274", "text": "Don't skip this", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0275", "text": "A smarter way to grow", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0276", "text": "Read this before posting again", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0277", "text": "This saves hours weekly", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0278", "text": "Your strategy check", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0279", "text": "One idea worth testing", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0280", "text": "Growth update inside", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0281", "text": "The missing piece?", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0282", "text": "Simple fix today", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0283", "text": "Worth your attention", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0284", "text": "This changes the game", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0285", "text": "Before you continue", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+  {"id": "hook_0286", "text": "Results start here", "platform": ["linkedin", "twitter", "instagram", "tiktok"], "goal": "engagement", "hookType": "emailsubject", "source": "SocialBu internal library"},
+
+  {"id": "hook_0287", "text": "Stop scrolling", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0288", "text": "Watch this first", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0289", "text": "Quick tip", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0290", "text": "This works", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0291", "text": "Don't miss this", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0292", "text": "Try this today", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0293", "text": "This changed everything", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0294", "text": "Most people miss this", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0295", "text": "Do this instead", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0296", "text": "Simple trick", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0297", "text": "Start here", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0298", "text": "One idea", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0299", "text": "This helps", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0300", "text": "Important update", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0301", "text": "Quick win", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0302", "text": "Better way", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0303", "text": "Small change", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0304", "text": "This saves time", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0305", "text": "Watch closely", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+  {"id": "hook_0306", "text": "Wait, this matters", "platform": ["instagram", "tiktok"], "goal": "engagement", "hookType": "shortvideo", "source": "SocialBu internal library"},
+
+  {"id": "hook_0307", "text": "You're doing too much", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0308", "text": "This looks wrong", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0309", "text": "Stop working harder", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0310", "text": "Everything changed after this", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0311", "text": "Ignore the usual advice", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0312", "text": "This breaks the rules", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0313", "text": "You don't need more tools", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0314", "text": "Less effort, better results", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0315", "text": "This shouldn't work", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"},
+  {"id": "hook_0316", "text": "The opposite works better", "platform": ["instagram", "tiktok", "linkedin"], "goal": "engagement", "hookType": "patterninterrupt", "source": "SocialBu internal library"}
 ]
