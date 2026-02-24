@@ -1,0 +1,317 @@
+id,text,platform,goal,hookType
+hook_0001,"Nobody is talking about this in [your niche]","instagram;tiktok;linkedin",engagement,curiosity
+hook_0002,"This changed everything for my [result]","instagram;twitter",engagement,curiosity
+hook_0003,"I tried this for 7 days… here's what happened","instagram;tiktok",engagement,curiosity
+hook_0004,"The hidden reason your [result] is stuck","linkedin",engagement,curiosity
+hook_0005,"This simple tweak doubled my results","instagram",traffic,curiosity
+hook_0006,"Most people miss this one thing","twitter",engagement,curiosity
+hook_0007,"I wish I knew this earlier","instagram",engagement,curiosity
+hook_0008,"This looks small but changes everything","instagram",engagement,curiosity
+hook_0009,"The truth behind fast growth","linkedin",engagement,curiosity
+hook_0010,"This works even if nothing else did","linkedin",follows,curiosity
+hook_0011,"What no one tells beginners","instagram",engagement,curiosity
+hook_0012,"This strategy feels unfair","linkedin",engagement,curiosity
+hook_0013,"Why this works when others fail","twitter",traffic,curiosity
+hook_0014,"I tested the popular advice","twitter",engagement,curiosity
+hook_0015,"The shortcut nobody shares","instagram",engagement,curiosity
+hook_0016,"This breaks the usual rules","linkedin",engagement,curiosity
+hook_0017,"The quiet trick top performers use","linkedin",traffic,curiosity
+hook_0018,"This looks wrong but works","tiktok",engagement,curiosity
+hook_0019,"What happened shocked me","instagram",engagement,curiosity
+hook_0020,"One small change, big impact","linkedin",follows,curiosity
+hook_0021,"Stop doing more. Do this instead","instagram;linkedin",engagement,contrarian
+hook_0022,"Hard work isn't the problem","instagram;linkedin",engagement,contrarian
+hook_0023,"Growth doesn't come from posting daily","instagram;linkedin",engagement,contrarian
+hook_0024,"You don't need a big audience","instagram;linkedin",engagement,contrarian
+hook_0025,"More tools won't fix this","instagram;linkedin",engagement,contrarian
+hook_0026,"Consistency alone won't grow you","instagram;linkedin",engagement,contrarian
+hook_0027,"Most advice is slowing you down","instagram;linkedin",engagement,contrarian
+hook_0028,"Stop chasing trends","instagram;linkedin",engagement,contrarian
+hook_0029,"You're optimizing the wrong thing","instagram;linkedin",engagement,contrarian
+hook_0030,"Busy doesn't mean productive","instagram;linkedin",engagement,contrarian
+hook_0031,"More content isn't the answer","instagram;linkedin",engagement,contrarian
+hook_0032,"You don't need motivation","instagram;linkedin",engagement,contrarian
+hook_0033,"Perfection is killing your growth","instagram;linkedin",engagement,contrarian
+hook_0034,"Stop learning. Start doing this","instagram;linkedin",engagement,contrarian
+hook_0035,"Scaling isn't about working harder","instagram;linkedin",engagement,contrarian
+hook_0036,"Small audiences can win big","instagram;linkedin",engagement,contrarian
+hook_0037,"Posting daily can hurt you","instagram;linkedin",engagement,contrarian
+hook_0038,"The popular strategy is outdated","instagram;linkedin",engagement,contrarian
+hook_0039,"Doing more is hurting results","instagram;linkedin",engagement,contrarian
+hook_0040,"Simple beats complex every time","instagram;linkedin",engagement,contrarian
+hook_0041,"You're losing results because of this","twitter;linkedin",engagement,mistake
+hook_0042,"This mistake costs people months","twitter;linkedin",engagement,mistake
+hook_0043,"Stop doing this immediately","twitter;linkedin",engagement,mistake
+hook_0044,"Most beginners ruin their progress here","twitter;linkedin",engagement,mistake
+hook_0045,"This silent mistake kills growth","twitter;linkedin",engagement,mistake
+hook_0046,"Avoid this common trap","twitter;linkedin",engagement,mistake
+hook_0047,"This looks right but isn't","twitter;linkedin",engagement,mistake
+hook_0048,"You're wasting time on this","twitter;linkedin",engagement,mistake
+hook_0049,"This habit blocks your results","twitter;linkedin",engagement,mistake
+hook_0050,"Most people quit right here","twitter;linkedin",engagement,mistake
+hook_0051,"This one mistake slows everything","twitter;linkedin",engagement,mistake
+hook_0052,"Stop copying what others do","twitter;linkedin",engagement,mistake
+hook_0053,"This shortcut backfires","twitter;linkedin",engagement,mistake
+hook_0054,"Wrong focus, wrong results","twitter;linkedin",engagement,mistake
+hook_0055,"You're solving the wrong problem","twitter;linkedin",engagement,mistake
+hook_0056,"This mistake looks productive","twitter;linkedin",engagement,mistake
+hook_0057,"Most people ignore this warning","twitter;linkedin",engagement,mistake
+hook_0058,"This is where growth breaks","twitter;linkedin",engagement,mistake
+hook_0059,"You're fixing the wrong thing","twitter;linkedin",engagement,mistake
+hook_0060,"This decision costs you daily","twitter;linkedin",engagement,mistake
+hook_0061,"How to get [result] without burning out","linkedin;twitter",traffic,howto
+hook_0062,"How to grow faster with less effort","linkedin;twitter",traffic,howto
+hook_0063,"How to fix slow results today","linkedin;twitter",traffic,howto
+hook_0064,"How to stand out in [your niche]","linkedin;twitter",traffic,howto
+hook_0065,"How to attract the right audience","linkedin;twitter",traffic,howto
+hook_0066,"How to turn attention into sales","linkedin;twitter",traffic,howto
+hook_0067,"How to stay consistent easily","linkedin;twitter",traffic,howto
+hook_0068,"How to simplify your workflow","linkedin;twitter",traffic,howto
+hook_0069,"How to grow without paid ads","linkedin;twitter",traffic,howto
+hook_0070,"How to create content that converts","linkedin;twitter",traffic,howto
+hook_0071,"How to get results in [timeframe]","linkedin;twitter",traffic,howto
+hook_0072,"How to start from zero","linkedin;twitter",traffic,howto
+hook_0073,"How to scale what's already working","linkedin;twitter",traffic,howto
+hook_0074,"How to fix low engagement fast","linkedin;twitter",traffic,howto
+hook_0075,"How to save hours every week","linkedin;twitter",traffic,howto
+hook_0076,"How to grow without a big team","linkedin;twitter",traffic,howto
+hook_0077,"How to make your message clear","linkedin;twitter",traffic,howto
+hook_0078,"How to turn skills into income","linkedin;twitter",traffic,howto
+hook_0079,"How to build systems that scale","linkedin;twitter",traffic,howto
+hook_0080,"How to grow with simple habits","linkedin;twitter",traffic,howto
+hook_0081,"I started with nothing","linkedin",engagement,story
+hook_0082,"This failure changed everything","linkedin",engagement,story
+hook_0083,"My worst decision taught me this","linkedin",engagement,story
+hook_0084,"From zero to [result]","linkedin",engagement,story
+hook_0085,"I almost quit before this happened","linkedin",engagement,story
+hook_0086,"What happened next surprised me","linkedin",engagement,story
+hook_0087,"This didn't work… until this","linkedin",engagement,story
+hook_0088,"The turning point was simple","linkedin",engagement,story
+hook_0089,"I tried everything before this","linkedin",engagement,story
+hook_0090,"One decision changed my path","linkedin",engagement,story
+hook_0091,"I learned this the hard way","linkedin",engagement,story
+hook_0092,"This moment changed my mindset","linkedin",engagement,story
+hook_0093,"Behind the scenes of my growth","linkedin",engagement,story
+hook_0094,"What I would do differently now","linkedin",engagement,story
+hook_0095,"The lesson nobody told me","linkedin",engagement,story
+hook_0096,"This small win mattered most","linkedin",engagement,story
+hook_0097,"This worked for 100+ people","linkedin",follows,authority
+hook_0098,"Real results from real users","linkedin",follows,authority
+hook_0099,"Data shows this works best","linkedin",follows,authority
+hook_0100,"Tested across multiple industries","linkedin",follows,authority
+hook_0101,"Proven strategy for consistent growth","linkedin",follows,authority
+hook_0102,"Backed by real numbers","linkedin",follows,authority
+hook_0103,"Used by top performers","linkedin",follows,authority
+hook_0104,"Results in under [timeframe]","linkedin",follows,authority
+hook_0105,"Clients achieved [result]","linkedin",follows,authority
+hook_0106,"This system scales reliably","linkedin",follows,authority
+hook_0107,"Measured and optimized","linkedin",follows,authority
+hook_0108,"Case study inside","linkedin",follows,authority
+hook_0109,"Before and after results","linkedin",follows,authority
+hook_0110,"What the numbers reveal","linkedin",follows,authority
+hook_0111,"Benchmark results explained","linkedin",follows,authority
+hook_0112,"This won't stay available long","linkedin",follows,fomo
+hook_0113,"You're late if you ignore this","linkedin",follows,fomo
+hook_0114,"Everyone is moving to this","linkedin",follows,fomo
+hook_0115,"Early users are winning fast","linkedin",follows,fomo
+hook_0116,"Limited spots open","linkedin",follows,fomo
+hook_0117,"Don't miss this shift","linkedin",follows,fomo
+hook_0118,"This window is closing","linkedin",follows,fomo
+hook_0119,"The opportunity is now","linkedin",follows,fomo
+hook_0120,"Before the market gets crowded","linkedin",follows,fomo
+hook_0121,"Act before prices change","linkedin",follows,fomo
+hook_0122,"This trend is accelerating","linkedin",follows,fomo
+hook_0123,"Get ahead while you can","linkedin",follows,fomo
+hook_0124,"Don't fall behind","linkedin",follows,fomo
+hook_0125,"The early advantage matters","linkedin",follows,fomo
+hook_0126,"Now is the easiest time","linkedin",follows,fomo
+hook_0127,"Why is your growth slowing?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0128,"What's blocking your results?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0129,"Are you solving the wrong problem?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0130,"What if this is the missing piece?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0131,"Are you overcomplicating this?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0132,"What would doubling results change?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0133,"Why do others grow faster?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0134,"Are you ready to scale?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0135,"What's your next move?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0136,"Is your strategy working?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0137,"What are you optimizing for?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0138,"Are you stuck or scaling?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0139,"What happens if you change this?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0140,"Are you measuring the right thing?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0141,"What's costing you time daily?","linkedin;twitter;instagram;tiktok",engagement,question
+hook_0142,"3 ways to get faster results","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0143,"5 mistakes beginners make","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0144,"7 tools that save hours","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0145,"4 habits that drive growth","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0146,"6 steps to consistent progress","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0147,"10 ideas you can use today","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0148,"3 changes that increase conversions","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0149,"5 patterns top performers follow","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0150,"8 shortcuts that actually work","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0151,"4 signs your strategy is broken","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0152,"6 ways to simplify your workflow","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0153,"5 ideas for quick wins","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0154,"3 things to stop doing now","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0155,"7 lessons from real results","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0156,"9 tactics that scale","linkedin;twitter;instagram;tiktok",engagement,listicle
+hook_0157,"Results in 30 days","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0158,"Fix this in 10 minutes","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0159,"Start seeing changes this week","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0160,"Build this in one hour","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0161,"Improve results today","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0162,"One week challenge","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0163,"Results faster than expected","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0164,"Quick win in 5 minutes","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0165,"From zero in 14 days","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0166,"Daily habit that works","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0167,"Weekend setup guide","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0168,"30-minute growth plan","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0169,"Short routine, big results","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0170,"Fast fix for slow progress","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0171,"Immediate impact strategy","linkedin;twitter;instagram;tiktok",engagement,timebased
+hook_0172,"Start even if you're new","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0173,"No experience needed","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0174,"Simple steps anyone can follow","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0175,"Beginner-friendly system","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0176,"Start from zero today","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0177,"No tools required","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0178,"Easy first step","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0179,"Learn this in minutes","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0180,"Start small, grow fast","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0181,"Perfect for beginners","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0182,"No budget needed","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0183,"Step-by-step guide","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0184,"Start without a team","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0185,"No tech skills needed","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0186,"Your first win starts here","linkedin;twitter;instagram;tiktok",engagement,beginner
+hook_0187,"Advanced strategy most skip","linkedin;twitter",traffic,advanced
+hook_0188,"What experts do differently","linkedin;twitter",traffic,advanced
+hook_0189,"Hidden lever for scaling","linkedin;twitter",traffic,advanced
+hook_0190,"Optimization beyond basics","linkedin;twitter",traffic,advanced
+hook_0191,"Pro-level workflow","linkedin;twitter",traffic,advanced
+hook_0192,"The 1% improvement rule","linkedin;twitter",traffic,advanced
+hook_0193,"Scaling without friction","linkedin;twitter",traffic,advanced
+hook_0194,"Deep optimization method","linkedin;twitter",traffic,advanced
+hook_0195,"Advanced metrics that matter","linkedin;twitter",traffic,advanced
+hook_0196,"Insider growth framework","linkedin;twitter",traffic,advanced
+hook_0197,"High-level execution plan","linkedin;twitter",traffic,advanced
+hook_0198,"What top performers automate","linkedin;twitter",traffic,advanced
+hook_0199,"Beyond beginner strategies","linkedin;twitter",traffic,advanced
+hook_0200,"The leverage mindset","linkedin;twitter",traffic,advanced
+hook_0201,"Advanced positioning tactic","linkedin;twitter",traffic,advanced
+hook_0202,"Growth isn't about posting daily","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0203,"More followers don't mean more sales","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0204,"You don't need expensive tools","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0205,"Viral isn't always profitable","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0206,"Consistency alone won't scale","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0207,"Automation isn't the enemy","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0208,"Small audiences convert better","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0209,"More content isn't better","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0210,"Engagement doesn't equal revenue","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0211,"You don't need perfect branding","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0212,"Longer content isn't always better","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0213,"Paid ads aren't required","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0214,"Trends don't build businesses","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0215,"Complex funnels aren't necessary","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0216,"More features won't fix this","linkedin;twitter;instagram;tiktok",engagement,mythbust
+hook_0217,"Low engagement is fixable","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0218,"Slow growth hurts momentum","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0219,"Burnout isn't the solution","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0220,"Stop wasting hours daily","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0221,"Too much effort, little return","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0222,"Feeling stuck? Start here","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0223,"No leads coming in?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0224,"Overwhelmed by tools?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0225,"Working hard, no results?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0226,"Content not converting?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0227,"Audience not responding?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0228,"Strategy feels confusing?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0229,"Time running out daily?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0230,"Growth feels slow?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0231,"Nothing seems to work?","linkedin;twitter;instagram;tiktok",engagement,painpoint
+hook_0232,"Small changes, big growth","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0233,"Turn attention into income","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0234,"Build once, scale forever","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0235,"Leverage what you already have","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0236,"Create assets that compound","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0237,"Turn skills into revenue","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0238,"Scale without more hours","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0239,"Grow with simple systems","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0240,"Use momentum to your advantage","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0241,"Multiply results, not effort","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0242,"Build long-term growth","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0243,"Position for bigger opportunities","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0244,"Create predictable results","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0245,"Design your growth engine","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0246,"Unlock hidden potential","linkedin;twitter;instagram;tiktok",traffic,opportunity
+hook_0247,"Get [result] without extra work","linkedin",follows,salespage
+hook_0248,"A simple system for consistent growth","linkedin",follows,salespage
+hook_0249,"Built for real results, not theory","linkedin",follows,salespage
+hook_0250,"Start seeing results in [timeframe]","linkedin",follows,salespage
+hook_0251,"No complex setup required","linkedin",follows,salespage
+hook_0252,"Designed for busy professionals","linkedin",follows,salespage
+hook_0253,"Proven across industries","linkedin",follows,salespage
+hook_0254,"Scale without burnout","linkedin",follows,salespage
+hook_0255,"Turn effort into predictable results","linkedin",follows,salespage
+hook_0256,"Works even if you tried everything","linkedin",follows,salespage
+hook_0257,"Step-by-step implementation included","linkedin",follows,salespage
+hook_0258,"Built for long-term growth","linkedin",follows,salespage
+hook_0259,"Clear strategy, simple execution","linkedin",follows,salespage
+hook_0260,"Remove guesswork completely","linkedin",follows,salespage
+hook_0261,"Results you can measure","linkedin",follows,salespage
+hook_0262,"Start from your current level","linkedin",follows,salespage
+hook_0263,"No prior experience needed","linkedin",follows,salespage
+hook_0264,"Built to scale with you","linkedin",follows,salespage
+hook_0265,"Simple, practical, effective","linkedin",follows,salespage
+hook_0266,"Start your transformation today","linkedin",follows,salespage
+hook_0267,"This might surprise you","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0268,"Quick idea for better results","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0269,"You're closer than you think","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0270,"Most people miss this","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0271,"Small change, big impact","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0272,"Your next growth step","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0273,"This worked better than expected","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0274,"Don't skip this","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0275,"A smarter way to grow","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0276,"Read this before posting again","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0277,"This saves hours weekly","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0278,"Your strategy check","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0279,"One idea worth testing","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0280,"Growth update inside","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0281,"The missing piece?","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0282,"Simple fix today","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0283,"Worth your attention","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0284,"This changes the game","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0285,"Before you continue","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0286,"Results start here","linkedin;twitter;instagram;tiktok",engagement,emailsubject
+hook_0287,"Stop scrolling","instagram;tiktok",engagement,shortvideo
+hook_0288,"Watch this first","instagram;tiktok",engagement,shortvideo
+hook_0289,"Quick tip","instagram;tiktok",engagement,shortvideo
+hook_0290,"This works","instagram;tiktok",engagement,shortvideo
+hook_0291,"Don't miss this","instagram;tiktok",engagement,shortvideo
+hook_0292,"Try this today","instagram;tiktok",engagement,shortvideo
+hook_0293,"This changed everything","instagram;tiktok",engagement,shortvideo
+hook_0294,"Most people miss this","instagram;tiktok",engagement,shortvideo
+hook_0295,"Do this instead","instagram;tiktok",engagement,shortvideo
+hook_0296,"Simple trick","instagram;tiktok",engagement,shortvideo
+hook_0297,"Start here","instagram;tiktok",engagement,shortvideo
+hook_0298,"One idea","instagram;tiktok",engagement,shortvideo
+hook_0299,"This helps","instagram;tiktok",engagement,shortvideo
+hook_0300,"Important update","instagram;tiktok",engagement,shortvideo
+hook_0301,"Quick win","instagram;tiktok",engagement,shortvideo
+hook_0302,"Better way","instagram;tiktok",engagement,shortvideo
+hook_0303,"Small change","instagram;tiktok",engagement,shortvideo
+hook_0304,"This saves time","instagram;tiktok",engagement,shortvideo
+hook_0305,"Watch closely","instagram;tiktok",engagement,shortvideo
+hook_0306,"Wait, this matters","instagram;tiktok",engagement,shortvideo
+hook_0307,"You're doing too much","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0308,"This looks wrong","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0309,"Stop working harder","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0310,"Everything changed after this","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0311,"Ignore the usual advice","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0312,"This breaks the rules","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0313,"You don't need more tools","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0314,"Less effort, better results","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0315,"This shouldn't work","instagram;tiktok;linkedin",engagement,patterninterrupt
+hook_0316,"The opposite works better","instagram;tiktok;linkedin",engagement,patterninterrupt
